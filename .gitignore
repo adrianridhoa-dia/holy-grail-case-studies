@@ -1,0 +1,26 @@
+# secret & env
+.env
+.env.*
+!.env.example
+*.session
+*.pem
+*.key
+cookies*
+storage_state*
+credentials*
+
+# cache & build
+__pycache__/
+.venv/
+venv/
+node_modules/
+*.log
+output/
+dist/
+build/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
