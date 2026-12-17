@@ -10,6 +10,7 @@ Kumpulan case study high-level dari sistem otomasi yang saya bangun. Setiap tuli
 | # | Case Study | Ringkasan |
 |---|---|---|
 | 1 | [Arsitek-Auto](case-studies/arsitek-auto.md) | Orkestrasi alur kerja BIM end-to-end, dari brief sampai dokumen proyek. |
+| 2 | [Studio 360](case-studies/studio-360.md) | Studio walkthrough 360 derajat: kamera bebas, render bertahap, dan perakitan video otomatis. |
 
 Case study lain akan ditambahkan kemudian.
 
